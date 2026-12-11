@@ -1,0 +1,31 @@
+{
+  "loading": "جارٍ التحميل",
+  "checkingSession": "جارٍ التحقق من جلستك",
+  "couldNotLoad": "تعذّر التحميل",
+  "tryAgain": "حاول مرة أخرى",
+  "close": "إغلاق",
+  "cancel": "إلغاء",
+  "save": "حفظ",
+  "edit": "تعديل",
+  "delete": "حذف",
+  "add": "إضافة",
+  "language": "اللغة",
+  "suggestedByAi": "اقتراح من الذكاء الاصطناعي",
+  "ai": "ذكاء",
+  "uncategorised": "بدون فئة",
+  "genericError": "حدث خطأ ما",
+  "status": {
+    "pending": "قيد الانتظار",
+    "approved": "موافق عليه",
+    "paid": "مدفوع",
+    "rejected": "مرفوض",
+    "active": "نشط",
+    "dormant": "خامل",
+    "closed": "مغلق"
+  },
+  "errorBoundary": {
+    "title": "حدث عطل في هذه الشاشة",
+    "hint": "أعد تحميل الصفحة. إذا استمر الأمر، أخبر المسؤول.",
+    "reload": "إعادة التحميل"
+  }
+}

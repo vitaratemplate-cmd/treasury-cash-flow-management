@@ -1,0 +1,31 @@
+{
+  "loading": "Carregando",
+  "checkingSession": "Verificando sua sessão",
+  "couldNotLoad": "Não foi possível carregar",
+  "tryAgain": "Tentar de novo",
+  "close": "Fechar",
+  "cancel": "Cancelar",
+  "save": "Salvar",
+  "edit": "Editar",
+  "delete": "Excluir",
+  "add": "Adicionar",
+  "language": "Idioma",
+  "suggestedByAi": "Sugerido pela IA",
+  "ai": "IA",
+  "uncategorised": "Sem categoria",
+  "genericError": "Algo deu errado",
+  "status": {
+    "pending": "pendente",
+    "approved": "aprovado",
+    "paid": "pago",
+    "rejected": "rejeitado",
+    "active": "ativa",
+    "dormant": "inativa",
+    "closed": "encerrada"
+  },
+  "errorBoundary": {
+    "title": "Algo quebrou nesta tela",
+    "hint": "Recarregue a página. Se continuar acontecendo, avise o administrador.",
+    "reload": "Recarregar"
+  }
+}

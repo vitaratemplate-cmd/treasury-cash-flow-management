@@ -1,0 +1,17 @@
+{
+  "dashboard": "Dashboard",
+  "accounts": "Accounts",
+  "transactions": "Transactions",
+  "forecast": "Forecast",
+  "payments": "Payments",
+  "reports": "Reports",
+  "users": "Users",
+  "searchPlaceholder": "Search transactions, payees, references…",
+  "searchAria": "Search transactions",
+  "signOut": "Sign out",
+  "roles": {
+    "admin": "Admin",
+    "treasurer": "Treasurer",
+    "viewer": "Viewer"
+  }
+}

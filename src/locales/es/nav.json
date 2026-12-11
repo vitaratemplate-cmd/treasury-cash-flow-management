@@ -1,0 +1,17 @@
+{
+  "dashboard": "Panel",
+  "accounts": "Cuentas",
+  "transactions": "Movimientos",
+  "forecast": "Previsión",
+  "payments": "Pagos",
+  "reports": "Informes",
+  "users": "Usuarios",
+  "searchPlaceholder": "Buscar movimientos, beneficiarios, referencias…",
+  "searchAria": "Buscar movimientos",
+  "signOut": "Cerrar sesión",
+  "roles": {
+    "admin": "Administrador",
+    "treasurer": "Tesorero",
+    "viewer": "Lector"
+  }
+}

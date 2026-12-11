@@ -1,0 +1,9 @@
+{
+  "default": "en",
+  "available": [
+    { "code": "en", "name": "English", "dir": "ltr" },
+    { "code": "es", "name": "Español", "dir": "ltr" },
+    { "code": "pt-BR", "name": "Português (Brasil)", "dir": "ltr" },
+    { "code": "ar-MA", "name": "العربية (المغرب)", "dir": "rtl" }
+  ]
+}

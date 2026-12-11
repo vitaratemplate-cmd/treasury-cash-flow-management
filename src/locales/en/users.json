@@ -1,0 +1,35 @@
+{
+  "title": "Users",
+  "subtitle": "Who can sign in and what they can do",
+  "addUser": "Add user",
+  "addTitle": "Add user",
+  "cols": {
+    "name": "Name",
+    "role": "Role",
+    "joined": "Joined",
+    "active": "Active"
+  },
+  "you": "You",
+  "demo": "Demo",
+  "roleFor": "Role for {{name}}",
+  "activeFor": "Active: {{name}}",
+  "roleHints": {
+    "admin": "Full access, approves payments, manages users",
+    "treasurer": "Manages money data. Cannot approve payments",
+    "viewer": "Read-only"
+  },
+  "toast": {
+    "updated": "User updated",
+    "created": "User created"
+  },
+  "form": {
+    "fullName": "Full name",
+    "email": "Work email",
+    "password": "Temporary password",
+    "passwordHint": "At least 8 characters. Share it securely.",
+    "role": "Role",
+    "cancel": "Cancel",
+    "saving": "Saving…",
+    "create": "Create user"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "dashboard": "لوحة التحكم",
+  "accounts": "الحسابات",
+  "transactions": "المعاملات",
+  "forecast": "التوقعات",
+  "payments": "المدفوعات",
+  "reports": "التقارير",
+  "users": "المستخدمون",
+  "searchPlaceholder": "ابحث في المعاملات والمستفيدين والمراجع…",
+  "searchAria": "البحث في المعاملات",
+  "signOut": "تسجيل الخروج",
+  "roles": {
+    "admin": "مسؤول",
+    "treasurer": "أمين الخزينة",
+    "viewer": "مشاهد"
+  }
+}

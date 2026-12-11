@@ -1,0 +1,35 @@
+{
+  "title": "Usuários",
+  "subtitle": "Quem pode entrar e o que cada pessoa pode fazer",
+  "addUser": "Adicionar usuário",
+  "addTitle": "Adicionar usuário",
+  "cols": {
+    "name": "Nome",
+    "role": "Função",
+    "joined": "Entrou em",
+    "active": "Ativo"
+  },
+  "you": "Você",
+  "demo": "Demo",
+  "roleFor": "Função de {{name}}",
+  "activeFor": "Ativo: {{name}}",
+  "roleHints": {
+    "admin": "Acesso total, aprova pagamentos e gerencia usuários",
+    "treasurer": "Gerencia os dados financeiros. Não pode aprovar pagamentos",
+    "viewer": "Somente leitura"
+  },
+  "toast": {
+    "updated": "Usuário atualizado",
+    "created": "Usuário criado"
+  },
+  "form": {
+    "fullName": "Nome completo",
+    "email": "E-mail corporativo",
+    "password": "Senha temporária",
+    "passwordHint": "Pelo menos 8 caracteres. Compartilhe com segurança.",
+    "role": "Função",
+    "cancel": "Cancelar",
+    "saving": "Salvando…",
+    "create": "Criar usuário"
+  }
+}

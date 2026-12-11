@@ -1,0 +1,38 @@
+{
+  "title": "Cash position",
+  "loading": "Loading your cash position",
+  "subtitle_one": "Across {{count}} active account · updated just now",
+  "subtitle_other": "Across {{count}} active accounts · updated just now",
+  "insights": "AI insights",
+  "reviewPayments": "Review payments",
+  "openForecast": "Open forecast",
+  "totalCash": "Total cash",
+  "change": {
+    "up": "{{amount}} up in 30 days",
+    "down": "{{amount}} down in 30 days"
+  },
+  "balance": "Balance",
+  "inflowToday": "Inflow today",
+  "outflowToday": "Outflow today",
+  "netToday": "Net today",
+  "yesterday": "Yesterday {{amount}}",
+  "transactions_one": "{{count}} transaction",
+  "transactions_other": "{{count}} transactions",
+  "outlook": {
+    "title": "13-week outlook",
+    "hint": "Projected balance with confidence range",
+    "details": "Details",
+    "expected": "Expected",
+    "lowCase": "Low case",
+    "highCase": "High case",
+    "safetyLine": "Safety line"
+  },
+  "dueSoon": {
+    "title": "Due soon",
+    "open": "{{count}} open · {{amount}}",
+    "emptyTitle": "Nothing due",
+    "emptyHint": "Approved and pending payments appear here.",
+    "all": "All payments"
+  },
+  "whereCashSits": "Where the cash sits"
+}

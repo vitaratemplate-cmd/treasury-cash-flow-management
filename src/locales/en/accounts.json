@@ -1,0 +1,41 @@
+{
+  "title": "Bank accounts",
+  "subtitle": "{{count}} accounts · {{total}} total",
+  "add": "Add account",
+  "emptyTitle": "No accounts yet",
+  "emptyHint": "Add your first bank account to start tracking cash.",
+  "currentBalance": "Current balance",
+  "opening": "Opening",
+  "in": "In",
+  "out": "Out",
+  "editAria": "Edit {{name}}",
+  "deleteAria": "Delete {{name}}",
+  "updated": "Account updated",
+  "added": "Account added",
+  "deleted": "Account deleted",
+  "confirmDelete": "Delete {{name}}? This cannot be undone.",
+  "modal": {
+    "editTitle": "Edit account",
+    "addTitle": "Add bank account"
+  },
+  "form": {
+    "name": "Account name",
+    "namePlaceholder": "Operating Account",
+    "bank": "Bank",
+    "number": "Account number",
+    "numberPlaceholder": "XXXX 1234",
+    "type": "Type",
+    "status": "Status",
+    "opening": "Opening balance (₹)",
+    "openingHint": "Balance before the first recorded transaction. Current balance is calculated from it.",
+    "colour": "Colour",
+    "saving": "Saving…",
+    "save": "Save account"
+  },
+  "types": {
+    "current": "current",
+    "savings": "savings",
+    "credit": "credit",
+    "wallet": "wallet"
+  }
+}

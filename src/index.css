@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Instrument Sans', sans-serif;
+  color: #14201F;
+  background: #F6F4EF;
+  -webkit-font-smoothing: antialiased;
+}
+
+html[dir='rtl'] body, html[dir='rtl'] h1, html[dir='rtl'] h2, html[dir='rtl'] h3, html[dir='rtl'] h4, html[dir='rtl'] .font-heading, html[dir='rtl'] .font-body { font-family: 'Noto Sans Arabic', 'Instrument Sans', sans-serif; letter-spacing: 0; }
+
+h1, h2, h3, h4, h5, h6 { font-family: 'Instrument Sans', sans-serif; letter-spacing: -0.015em; }
+.font-heading { font-family: 'Instrument Sans', sans-serif; }
+.font-body { font-family: 'Instrument Sans', sans-serif; }
+.num { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+
+@layer components {
+  .card { @apply rounded-2xl border border-line bg-white shadow-card; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition disabled:opacity-50 disabled:cursor-not-allowed; }
+  .btn-primary { @apply btn bg-primary text-white hover:bg-primary-light; }
+  .btn-ghost { @apply btn border border-line bg-white text-ink hover:bg-primary-50; }
+  .btn-danger { @apply btn bg-coral text-white hover:opacity-90; }
+  .input { @apply w-full rounded-xl border border-line bg-white px-3.5 py-2.5 text-sm text-ink outline-none transition placeholder:text-ink-mute focus:border-primary focus:ring-4 focus:ring-primary/10; }
+  .label { @apply mb-1.5 block text-xs font-semibold uppercase tracking-wider text-ink-soft; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold; }
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #D5D0C3; border-radius: 8px; }

@@ -1,0 +1,160 @@
+{
+  "nav": {
+    "features": "Qué hace",
+    "login": "Acceso de administrador"
+  },
+  "badge": "Tesorería con IA integrada",
+  "title1": "Conozca su efectivo,",
+  "title2": "antes de que se mueva.",
+  "lead": "{{app_name}} ofrece a los equipos de finanzas una vista en vivo de cada cuenta bancaria, un pronóstico que se construye solo y alertas que llegan cuando aún hay tiempo de actuar.",
+  "invite": "El acceso es por invitación de su administrador de finanzas.",
+  "flag": "Déficit detectado con 6 semanas de anticipación",
+  "featuresTitle": "Todo lo que necesita una mesa de tesorería, y nada que no necesite",
+  "footer": "© {{app_name}} Tesorería",
+  "features": {
+    "categorise": {
+      "title": "Transacciones categorizadas automáticamente",
+      "text": "Los movimientos bancarios se clasifican en la categoría correcta apenas llegan, y el sistema aprende de cada corrección."
+    },
+    "forecast": {
+      "title": "Pronóstico inteligente a 13 semanas",
+      "text": "Los sueldos, alquileres y pagos a proveedores recurrentes se detectan en su historial y se proyectan con un rango de confianza."
+    },
+    "alerts": {
+      "title": "Alertas de déficit",
+      "text": "Entérese con semanas de anticipación de una caída por debajo de su línea de seguridad, junto con los pagos que la provocan."
+    },
+    "unusual": {
+      "title": "Detección de pagos inusuales",
+      "text": "Los duplicados, los montos excesivos y los beneficiarios nuevos se marcan antes de que alguien los apruebe."
+    },
+    "approvals": {
+      "title": "Aprobaciones con separación de funciones",
+      "text": "Quien crea un pago nunca puede aprobarlo. Cada rol ve únicamente lo que le corresponde."
+    },
+    "workspace": {
+      "title": "Un espacio de trabajo tranquilo",
+      "text": "Cuentas, transacciones, pagos e informes comparten una única fuente de verdad, así que las cifras siempre coinciden."
+    }
+  },
+  "preview": {
+    "totalCash": "Efectivo total",
+    "up": "más en 30 días",
+    "outlook": "Próximas 13 semanas",
+    "inflow": "Entradas",
+    "outflow": "Salidas",
+    "lowest": "Punto más bajo",
+    "alert": "El efectivo baja de tu línea de seguridad en la semana 8"
+  },
+  "stats": {
+    "weeks": {
+      "value": "13",
+      "label": "semanas de previsión, recalculada a diario"
+    },
+    "early": {
+      "value": "6 sem.",
+      "label": "aviso habitual antes de un déficit"
+    },
+    "learn": {
+      "value": "Cada corrección",
+      "label": "enseña al categorizador"
+    },
+    "roles": {
+      "value": "3 roles",
+      "label": "administrador, tesorero, lector"
+    }
+  },
+  "how": {
+    "title": "Del extracto bancario a la decisión en tres pasos",
+    "steps": [
+      {
+        "title": "Trae tus datos",
+        "text": "Añade cuentas y pega o importa un extracto bancario. Reservoir lee fechas, cargos y abonos por ti."
+      },
+      {
+        "title": "Deja que la IA ordene",
+        "text": "Cada línea se categoriza, se detectan los pagos recurrentes y se proyectan las próximas 13 semanas con un rango probable."
+      },
+      {
+        "title": "Aprueba y mantente al día",
+        "text": "Una segunda persona aprueba cada pago. Las alertas avisan con tiempo cuando el efectivo baje de tu línea de seguridad."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Claridad de caja para todo el equipo financiero",
+    "text": "Reservoir es solo por invitación. Pide a tu administrador financiero que te añada y luego inicia sesión con tu correo de trabajo."
+  },
+  "modules": {
+    "title": "Qué hay dentro de la aplicación",
+    "lead": "Siete módulos conectados, una única fuente de verdad para tu efectivo.",
+    "items": [
+      {
+        "title": "Panel",
+        "text": "Efectivo total, entradas y salidas de hoy, tendencia de 30 días, pagos próximos e ideas de la IA de un vistazo."
+      },
+      {
+        "title": "Cuentas",
+        "text": "Cada cuenta bancaria, monedero o ahorro con un saldo en vivo calculado a partir de sus movimientos."
+      },
+      {
+        "title": "Movimientos",
+        "text": "Busca, filtra, edita e importa extractos bancarios en CSV. La IA sugiere categorías y mejora a medida que las corriges."
+      },
+      {
+        "title": "Previsión",
+        "text": "Proyección a 13 semanas con rango probable, línea de seguridad, factores semana a semana y puntuación de precisión."
+      },
+      {
+        "title": "Pagos",
+        "text": "Crea, aprueba y paga en tres pasos. Quien crea un pago no puede aprobarlo."
+      },
+      {
+        "title": "Informes",
+        "text": "Flujo de caja por día, semana o mes y por categoría, con exportación a CSV en un clic."
+      },
+      {
+        "title": "Usuarios y roles",
+        "text": "Invita a tu equipo como administrador, tesorero o lector, y desactiva a cualquiera en un clic."
+      }
+    ]
+  },
+  "uses": {
+    "title": "Para qué sirve",
+    "items": [
+      {
+        "title": "Ver el déficit antes de que ocurra",
+        "text": "Sabe con semanas de antelación cuándo el efectivo bajará de tu línea de seguridad y qué pagos lo causan."
+      },
+      {
+        "title": "Mantener los pagos bajo control",
+        "text": "Cada pago se revisa en busca de duplicados, importes inusuales y beneficiarios nuevos antes de aprobarse."
+      },
+      {
+        "title": "Cerrar el mes más rápido",
+        "text": "Importa el extracto, deja que la IA ordene cada línea, corrige las pocas dudosas y exporta el informe."
+      },
+      {
+        "title": "Responder \"¿cuánto efectivo tenemos?\"",
+        "text": "Una cifra en vivo de todas las cuentas, siempre al día, sin hojas de cálculo que conciliar."
+      }
+    ]
+  },
+  "roles": {
+    "title": "Pensado para todo el equipo financiero",
+    "items": [
+      {
+        "name": "Administrador",
+        "text": "Aprueba o rechaza pagos, gestiona usuarios y fija la línea de seguridad."
+      },
+      {
+        "name": "Tesorero",
+        "text": "Registra movimientos, planifica la previsión y prepara pagos."
+      },
+      {
+        "name": "Lector",
+        "text": "Consulta saldos, previsiones e informes sin cambiar nada."
+      }
+    ]
+  }
+}

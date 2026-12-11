@@ -1,0 +1,31 @@
+{
+  "loading": "Loading",
+  "checkingSession": "Checking your session",
+  "couldNotLoad": "Could not load this",
+  "tryAgain": "Try again",
+  "close": "Close",
+  "cancel": "Cancel",
+  "save": "Save",
+  "edit": "Edit",
+  "delete": "Delete",
+  "add": "Add",
+  "language": "Language",
+  "suggestedByAi": "Suggested by AI",
+  "ai": "AI",
+  "uncategorised": "Uncategorised",
+  "genericError": "Something went wrong",
+  "status": {
+    "pending": "pending",
+    "approved": "approved",
+    "paid": "paid",
+    "rejected": "rejected",
+    "active": "active",
+    "dormant": "dormant",
+    "closed": "closed"
+  },
+  "errorBoundary": {
+    "title": "Something broke on this screen",
+    "hint": "Reload the page. If it keeps happening, tell your administrator.",
+    "reload": "Reload"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Posição de caixa",
+  "loading": "Carregando sua posição de caixa",
+  "subtitle_one": "Em {{count}} conta ativa · atualizado agora mesmo",
+  "subtitle_other": "Em {{count}} contas ativas · atualizado agora mesmo",
+  "insights": "Insights de IA",
+  "reviewPayments": "Revisar pagamentos",
+  "openForecast": "Abrir previsão",
+  "totalCash": "Caixa total",
+  "change": {
+    "up": "{{amount}} a mais em 30 dias",
+    "down": "{{amount}} a menos em 30 dias"
+  },
+  "balance": "Saldo",
+  "inflowToday": "Entradas de hoje",
+  "outflowToday": "Saídas de hoje",
+  "netToday": "Líquido de hoje",
+  "yesterday": "Ontem {{amount}}",
+  "transactions_one": "{{count}} transação",
+  "transactions_other": "{{count}} transações",
+  "outlook": {
+    "title": "Perspectiva de 13 semanas",
+    "hint": "Saldo projetado com faixa de confiança",
+    "details": "Detalhes",
+    "expected": "Esperado",
+    "lowCase": "Cenário baixo",
+    "highCase": "Cenário alto",
+    "safetyLine": "Linha de segurança"
+  },
+  "dueSoon": {
+    "title": "Vencem em breve",
+    "open": "{{count}} em aberto · {{amount}}",
+    "emptyTitle": "Nada a vencer",
+    "emptyHint": "Pagamentos aprovados e pendentes aparecem aqui.",
+    "all": "Todos os pagamentos"
+  },
+  "whereCashSits": "Onde está o caixa"
+}

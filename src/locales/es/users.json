@@ -1,0 +1,35 @@
+{
+  "title": "Usuarios",
+  "subtitle": "Quién puede iniciar sesión y qué puede hacer",
+  "addUser": "Agregar usuario",
+  "addTitle": "Agregar usuario",
+  "cols": {
+    "name": "Nombre",
+    "role": "Rol",
+    "joined": "Se unió",
+    "active": "Activo"
+  },
+  "you": "Tú",
+  "demo": "Demo",
+  "roleFor": "Rol de {{name}}",
+  "activeFor": "Activo: {{name}}",
+  "roleHints": {
+    "admin": "Acceso total, aprueba pagos y gestiona usuarios",
+    "treasurer": "Gestiona los datos financieros. No puede aprobar pagos",
+    "viewer": "Solo lectura"
+  },
+  "toast": {
+    "updated": "Usuario actualizado",
+    "created": "Usuario creado"
+  },
+  "form": {
+    "fullName": "Nombre completo",
+    "email": "Correo de trabajo",
+    "password": "Contraseña temporal",
+    "passwordHint": "Mínimo 8 caracteres. Compártela de forma segura.",
+    "role": "Rol",
+    "cancel": "Cancelar",
+    "saving": "Guardando…",
+    "create": "Crear usuario"
+  }
+}

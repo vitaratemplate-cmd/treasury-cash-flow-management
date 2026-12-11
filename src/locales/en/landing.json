@@ -1,0 +1,160 @@
+{
+  "nav": {
+    "features": "What it does",
+    "login": "Admin login"
+  },
+  "badge": "Treasury with built-in AI",
+  "title1": "Know your cash,",
+  "title2": "before it moves.",
+  "lead": "{{app_name}} gives finance teams one live view of every bank account, a forecast that builds itself and alerts that arrive while there is still time to act.",
+  "invite": "Access is by invitation from your finance administrator.",
+  "flag": "Shortfall flagged 6 weeks early",
+  "featuresTitle": "Everything a treasury desk needs, nothing it does not",
+  "footer": "© {{app_name}} Treasury",
+  "features": {
+    "categorise": {
+      "title": "Auto-categorised transactions",
+      "text": "Bank lines are sorted into the right category the moment they arrive, and the system learns from every correction."
+    },
+    "forecast": {
+      "title": "13-week smart forecast",
+      "text": "Recurring salaries, rent and vendor runs are detected from your history and projected with a confidence range."
+    },
+    "alerts": {
+      "title": "Shortfall alerts",
+      "text": "Hear about a dip below your safety line weeks ahead, with the payments that cause it."
+    },
+    "unusual": {
+      "title": "Unusual payment detection",
+      "text": "Duplicates, oversized amounts and first-time payees are flagged before anyone approves them."
+    },
+    "approvals": {
+      "title": "Approvals that separate duties",
+      "text": "The person who creates a payment can never approve it. Every role sees only what it should."
+    },
+    "workspace": {
+      "title": "One calm workspace",
+      "text": "Accounts, transactions, payments and reports share one source of truth, so numbers always agree."
+    }
+  },
+  "preview": {
+    "totalCash": "Total cash",
+    "up": "up in 30 days",
+    "outlook": "Next 13 weeks",
+    "inflow": "Inflow",
+    "outflow": "Outflow",
+    "lowest": "Lowest point",
+    "alert": "Cash dips below your safety line in week 8"
+  },
+  "stats": {
+    "weeks": {
+      "value": "13",
+      "label": "weeks of forecast, rebuilt daily"
+    },
+    "early": {
+      "value": "6 wks",
+      "label": "typical warning before a shortfall"
+    },
+    "learn": {
+      "value": "Every fix",
+      "label": "teaches the categoriser"
+    },
+    "roles": {
+      "value": "3 roles",
+      "label": "admin, treasurer, viewer"
+    }
+  },
+  "how": {
+    "title": "From bank statement to decision in three steps",
+    "steps": [
+      {
+        "title": "Bring in your data",
+        "text": "Add accounts and paste or import a bank statement. Reservoir reads dates, debits and credits for you."
+      },
+      {
+        "title": "Let the AI do the sorting",
+        "text": "Every line is categorised, recurring payments are found, and the next 13 weeks are projected with a likely range."
+      },
+      {
+        "title": "Approve and stay ahead",
+        "text": "A second person approves each payment. Alerts tell you early when cash will dip below your safety line."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Cash clarity for the whole finance team",
+    "text": "Reservoir is invitation only. Ask your finance administrator to add you, then sign in with your work email."
+  },
+  "modules": {
+    "title": "What is inside the app",
+    "lead": "Seven connected modules, one source of truth for your cash.",
+    "items": [
+      {
+        "title": "Dashboard",
+        "text": "Total cash, today's inflow and outflow, a 30-day trend, due payments and AI insights at a glance."
+      },
+      {
+        "title": "Accounts",
+        "text": "Every bank account, wallet and savings pot with a live balance worked out from its transactions."
+      },
+      {
+        "title": "Transactions",
+        "text": "Search, filter, edit and import bank statements as CSV. Categories are suggested by AI and improve as you correct them."
+      },
+      {
+        "title": "Forecast",
+        "text": "A 13-week projection with a likely range, a safety line, week-by-week drivers and an accuracy score."
+      },
+      {
+        "title": "Payments",
+        "text": "Create, approve and pay in three steps. The person who creates a payment cannot approve it."
+      },
+      {
+        "title": "Reports",
+        "text": "Cash flow by day, week or month and by category, with a one-click CSV export."
+      },
+      {
+        "title": "Users and roles",
+        "text": "Invite your team as admin, treasurer or viewer, and switch anyone off in a click."
+      }
+    ]
+  },
+  "uses": {
+    "title": "What you use it for",
+    "items": [
+      {
+        "title": "See the shortfall before it happens",
+        "text": "Know weeks ahead when cash will dip below your safety line, and which payments cause it."
+      },
+      {
+        "title": "Keep payments under control",
+        "text": "Every payment is checked for duplicates, unusual amounts and new payees before someone approves it."
+      },
+      {
+        "title": "Close the month faster",
+        "text": "Import the statement, let the AI sort every line, fix the few it is unsure about and export the report."
+      },
+      {
+        "title": "Answer \"how much cash do we have?\"",
+        "text": "One live number across all accounts, always up to date, with no spreadsheet to reconcile."
+      }
+    ]
+  },
+  "roles": {
+    "title": "Built for the whole finance team",
+    "items": [
+      {
+        "name": "Admin",
+        "text": "Approves or rejects payments, manages users and sets the safety line."
+      },
+      {
+        "name": "Treasurer",
+        "text": "Records transactions, plans the forecast and prepares payments."
+      },
+      {
+        "name": "Viewer",
+        "text": "Reads balances, forecasts and reports without changing anything."
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Cuentas bancarias",
+  "subtitle": "{{count}} cuentas · {{total}} en total",
+  "add": "Agregar cuenta",
+  "emptyTitle": "Aún no hay cuentas",
+  "emptyHint": "Agregue su primera cuenta bancaria para empezar a seguir su efectivo.",
+  "currentBalance": "Saldo actual",
+  "opening": "Inicial",
+  "in": "Entradas",
+  "out": "Salidas",
+  "editAria": "Editar {{name}}",
+  "deleteAria": "Eliminar {{name}}",
+  "updated": "Cuenta actualizada",
+  "added": "Cuenta agregada",
+  "deleted": "Cuenta eliminada",
+  "confirmDelete": "¿Eliminar {{name}}? Esta acción no se puede deshacer.",
+  "modal": {
+    "editTitle": "Editar cuenta",
+    "addTitle": "Agregar cuenta bancaria"
+  },
+  "form": {
+    "name": "Nombre de la cuenta",
+    "namePlaceholder": "Cuenta operativa",
+    "bank": "Banco",
+    "number": "Número de cuenta",
+    "numberPlaceholder": "XXXX 1234",
+    "type": "Tipo",
+    "status": "Estado",
+    "opening": "Saldo inicial (₹)",
+    "openingHint": "Saldo antes de la primera transacción registrada. El saldo actual se calcula a partir de él.",
+    "colour": "Color",
+    "saving": "Guardando…",
+    "save": "Guardar cuenta"
+  },
+  "types": {
+    "current": "corriente",
+    "savings": "ahorros",
+    "credit": "crédito",
+    "wallet": "billetera"
+  }
+}

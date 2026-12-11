@@ -1,0 +1,17 @@
+{
+  "dashboard": "Painel",
+  "accounts": "Contas",
+  "transactions": "Transações",
+  "forecast": "Previsão",
+  "payments": "Pagamentos",
+  "reports": "Relatórios",
+  "users": "Usuários",
+  "searchPlaceholder": "Buscar transações, beneficiários, referências…",
+  "searchAria": "Buscar transações",
+  "signOut": "Sair",
+  "roles": {
+    "admin": "Administrador",
+    "treasurer": "Tesoureiro",
+    "viewer": "Leitor"
+  }
+}

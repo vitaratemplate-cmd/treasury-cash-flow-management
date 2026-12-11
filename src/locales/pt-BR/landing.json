@@ -1,0 +1,160 @@
+{
+  "nav": {
+    "features": "O que ele faz",
+    "login": "Login do administrador"
+  },
+  "badge": "Tesouraria com IA integrada",
+  "title1": "Conheça seu caixa,",
+  "title2": "antes que ele se mova.",
+  "lead": "O {{app_name}} oferece às equipes financeiras uma visão em tempo real de cada conta bancária, uma previsão que se constrói sozinha e alertas que chegam enquanto ainda há tempo de agir.",
+  "invite": "O acesso é por convite do administrador financeiro da sua empresa.",
+  "flag": "Déficit sinalizado com 6 semanas de antecedência",
+  "featuresTitle": "Tudo o que uma mesa de tesouraria precisa, e nada além disso",
+  "footer": "© {{app_name}} Tesouraria",
+  "features": {
+    "categorise": {
+      "title": "Transações categorizadas automaticamente",
+      "text": "Os lançamentos bancários são classificados na categoria certa assim que chegam, e o sistema aprende com cada correção."
+    },
+    "forecast": {
+      "title": "Previsão inteligente de 13 semanas",
+      "text": "Salários, aluguéis e pagamentos recorrentes a fornecedores são detectados no seu histórico e projetados com uma faixa de confiança."
+    },
+    "alerts": {
+      "title": "Alertas de déficit",
+      "text": "Saiba com semanas de antecedência que o saldo vai cair abaixo da sua linha de segurança, junto com os pagamentos que causam isso."
+    },
+    "unusual": {
+      "title": "Detecção de pagamentos incomuns",
+      "text": "Duplicidades, valores acima do normal e beneficiários novos são sinalizados antes que alguém aprove."
+    },
+    "approvals": {
+      "title": "Aprovações com segregação de funções",
+      "text": "Quem cria um pagamento nunca pode aprová-lo. Cada perfil vê apenas o que deve ver."
+    },
+    "workspace": {
+      "title": "Um espaço de trabalho tranquilo",
+      "text": "Contas, transações, pagamentos e relatórios compartilham uma única fonte de verdade, então os números sempre batem."
+    }
+  },
+  "preview": {
+    "totalCash": "Caixa total",
+    "up": "a mais em 30 dias",
+    "outlook": "Próximas 13 semanas",
+    "inflow": "Entradas",
+    "outflow": "Saídas",
+    "lowest": "Ponto mais baixo",
+    "alert": "O caixa cai abaixo da sua linha de segurança na semana 8"
+  },
+  "stats": {
+    "weeks": {
+      "value": "13",
+      "label": "semanas de previsão, refeita todo dia"
+    },
+    "early": {
+      "value": "6 sem.",
+      "label": "aviso típico antes de um déficit"
+    },
+    "learn": {
+      "value": "Cada correção",
+      "label": "ensina o categorizador"
+    },
+    "roles": {
+      "value": "3 papéis",
+      "label": "administrador, tesoureiro, leitor"
+    }
+  },
+  "how": {
+    "title": "Do extrato bancário à decisão em três passos",
+    "steps": [
+      {
+        "title": "Traga seus dados",
+        "text": "Adicione contas e cole ou importe um extrato bancário. O Reservoir lê datas, débitos e créditos para você."
+      },
+      {
+        "title": "Deixe a IA organizar",
+        "text": "Cada linha é categorizada, os pagamentos recorrentes são encontrados e as próximas 13 semanas são projetadas com uma faixa provável."
+      },
+      {
+        "title": "Aprove e saia na frente",
+        "text": "Uma segunda pessoa aprova cada pagamento. Os alertas avisam cedo quando o caixa cair abaixo da sua linha de segurança."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Clareza de caixa para toda a equipe financeira",
+    "text": "O Reservoir é somente por convite. Peça ao administrador financeiro para adicionar você e depois entre com seu e-mail de trabalho."
+  },
+  "modules": {
+    "title": "O que há dentro do aplicativo",
+    "lead": "Sete módulos conectados, uma única fonte de verdade para o seu caixa.",
+    "items": [
+      {
+        "title": "Painel",
+        "text": "Caixa total, entradas e saídas de hoje, tendência de 30 dias, pagamentos a vencer e insights da IA num relance."
+      },
+      {
+        "title": "Contas",
+        "text": "Cada conta bancária, carteira ou poupança com saldo ao vivo calculado a partir das suas transações."
+      },
+      {
+        "title": "Transações",
+        "text": "Busque, filtre, edite e importe extratos bancários em CSV. A IA sugere categorias e melhora conforme você corrige."
+      },
+      {
+        "title": "Previsão",
+        "text": "Projeção de 13 semanas com faixa provável, linha de segurança, fatores semana a semana e nota de precisão."
+      },
+      {
+        "title": "Pagamentos",
+        "text": "Crie, aprove e pague em três passos. Quem cria um pagamento não pode aprová-lo."
+      },
+      {
+        "title": "Relatórios",
+        "text": "Fluxo de caixa por dia, semana ou mês e por categoria, com exportação em CSV num clique."
+      },
+      {
+        "title": "Usuários e papéis",
+        "text": "Convide sua equipe como administrador, tesoureiro ou leitor e desative qualquer pessoa num clique."
+      }
+    ]
+  },
+  "uses": {
+    "title": "Para que serve",
+    "items": [
+      {
+        "title": "Ver o déficit antes que aconteça",
+        "text": "Saiba com semanas de antecedência quando o caixa cairá abaixo da sua linha de segurança e quais pagamentos causam isso."
+      },
+      {
+        "title": "Manter os pagamentos sob controle",
+        "text": "Cada pagamento é verificado quanto a duplicidades, valores incomuns e novos beneficiários antes de ser aprovado."
+      },
+      {
+        "title": "Fechar o mês mais rápido",
+        "text": "Importe o extrato, deixe a IA organizar cada linha, corrija as poucas incertas e exporte o relatório."
+      },
+      {
+        "title": "Responder \"quanto temos em caixa?\"",
+        "text": "Um número ao vivo de todas as contas, sempre atualizado, sem planilha para conciliar."
+      }
+    ]
+  },
+  "roles": {
+    "title": "Feito para toda a equipe financeira",
+    "items": [
+      {
+        "name": "Administrador",
+        "text": "Aprova ou rejeita pagamentos, gerencia usuários e define a linha de segurança."
+      },
+      {
+        "name": "Tesoureiro",
+        "text": "Registra transações, planeja a previsão e prepara pagamentos."
+      },
+      {
+        "name": "Leitor",
+        "text": "Consulta saldos, previsões e relatórios sem alterar nada."
+      }
+    ]
+  }
+}

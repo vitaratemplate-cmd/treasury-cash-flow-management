@@ -1,0 +1,38 @@
+{
+  "title": "الوضع النقدي",
+  "loading": "جارٍ تحميل وضعك النقدي",
+  "subtitle_one": "عبر {{count}} حساب نشط · تم التحديث للتو",
+  "subtitle_other": "عبر {{count}} حسابات نشطة · تم التحديث للتو",
+  "insights": "رؤى الذكاء الاصطناعي",
+  "reviewPayments": "مراجعة المدفوعات",
+  "openForecast": "فتح التوقعات",
+  "totalCash": "إجمالي السيولة",
+  "change": {
+    "up": "ارتفاع بمقدار {{amount}} خلال 30 يومًا",
+    "down": "انخفاض بمقدار {{amount}} خلال 30 يومًا"
+  },
+  "balance": "الرصيد",
+  "inflowToday": "المقبوضات اليوم",
+  "outflowToday": "المدفوعات الصادرة اليوم",
+  "netToday": "الصافي اليوم",
+  "yesterday": "أمس {{amount}}",
+  "transactions_one": "{{count}} معاملة",
+  "transactions_other": "{{count}} معاملات",
+  "outlook": {
+    "title": "توقعات 13 أسبوعًا",
+    "hint": "الرصيد المتوقع مع نطاق الثقة",
+    "details": "التفاصيل",
+    "expected": "المتوقع",
+    "lowCase": "السيناريو المنخفض",
+    "highCase": "السيناريو المرتفع",
+    "safetyLine": "خط الأمان"
+  },
+  "dueSoon": {
+    "title": "مستحقة قريبًا",
+    "open": "{{count}} مفتوحة · {{amount}}",
+    "emptyTitle": "لا شيء مستحق",
+    "emptyHint": "تظهر هنا المدفوعات المعتمدة والمعلقة.",
+    "all": "كل المدفوعات"
+  },
+  "whereCashSits": "أين توجد السيولة"
+}
